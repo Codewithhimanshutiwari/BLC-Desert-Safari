@@ -1,0 +1,2414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Packages | BLC Desert Safari Jaisalmer</title>
+    <meta name="description" content="Explore our curated desert safari packages in Jaisalmer. From budget-friendly to luxury experiences, find your perfect desert adventure.">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="shortcut icon" href="images/logo.png" type="image/png">
+
+    <style>
+        :root {
+            --primary-gold: #F4B41A;
+            --primary-brown: #3E2723;
+            --dark-brown: #2C1810;
+            --light-gold: #FFD54F;
+            --text-dark: #212121;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+            color: var(--text-dark);
+        }
+        
+        /* Preloader */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--primary-brown), var(--dark-brown));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+        
+        .loader {
+            width: 60px;
+            height: 60px;
+            border: 5px solid var(--light-gold);
+            border-top: 5px solid var(--primary-gold);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Navigation - ALWAYS FIXED */
+        .navbar {
+            background: rgba(62, 39, 35, 0.95) !important;
+            /* padding: 15px 0; */
+            transition: all 0.3s;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        
+        .navbar-brand {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--primary-gold) !important;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .navbar-logo {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-gold), var(--light-gold));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: var(--primary-brown);
+            box-shadow: 0 4px 15px rgba(244, 180, 26, 0.4);
+        }
+        .navbar-logo img {
+            width: 80px;
+            height: 80px;
+        }
+        
+        
+        .navbar-nav .nav-link {
+            color: #fff !important;
+            margin: 0 15px;
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s;
+        }
+        
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: var(--primary-gold) !important;
+        }
+        
+        .navbar-nav .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-gold);
+            transition: width 0.3s;
+        }
+
+        .nav-link.active::after {
+            width: 100%;
+        }
+        
+        .navbar-nav .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .btn-book-now {
+            background: linear-gradient(135deg, var(--primary-gold), var(--light-gold));
+            color: var(--primary-brown);
+            padding: 10px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            border: none;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(244, 180, 26, 0.4);
+        }
+        
+        .btn-book-now:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(244, 180, 26, 0.6);
+            color: var(--primary-brown);
+        }
+         @media (max-width: 768px) {
+            .navbar-logo, .navbar-logo img {
+                width: 60px;
+                height: 60px;
+            
+          }
+        }       
+
+        @media (max-width: 576px) {
+            .navbar-logo, .navbar-logo img {
+                width: 50px;
+                height: 50px;
+            }
+        }
+
+        /* Page Hero */
+        .page-hero {
+            height: 300px;
+            background: linear-gradient(135deg, rgba(6, 39, 35, 0.2), rgba(44, 24, 16, 0.2)), url('images/package-hero.jpeg') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 100px;
+            position: relative;
+        }
+        
+        .page-hero h1 {
+            font-size: 2.6rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+            animation: fadeInDown 1s ease;
+        }
+        
+        .breadcrumb-custom {
+            background: rgba(57, 49, 49, 0.4);
+            padding: 10px 20px;
+            border-radius: 30px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            animation: fadeInUp 1s ease 0.3s backwards;
+        }
+        
+        .breadcrumb-custom a {
+            color: var(--primary-gold);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .breadcrumb-custom span {
+            color: white;
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Filter Section */
+        .filter-section {
+            padding: 2rem 0;
+            background: white;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .filter-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            justify-content: center;
+        }
+
+        .filter-btn {
+            padding: 0.7rem 1.5rem;
+            border: 2px solid var(--primary-gold);
+            background: white;
+            color: var(--primary-brown);
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: clamp(0.85rem, 2vw, 1rem);
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary-gold);
+            color: var(--primary-brown);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(244, 180, 26, 0.4);
+        }
+
+        /* Section Styles */
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-title h2 {
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: bold;
+            color: var(--primary-brown);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--primary-gold);
+            border-radius: 2px;
+        }
+        
+        .section-title p {
+            color: #666;
+            font-size: clamp(1rem, 2vw, 1.1rem);
+        }
+
+/* Packages Section */
+.packages-section {
+    padding: 20px 0;
+    background: #f8f9fa;
+}
+
+.package-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 30px rgba(0,0,0,0.1);
+    transition: all 0.4s;
+    height: 100%;
+    position: relative;
+    display: none;
+}
+
+.package-card.show {
+    display: block;
+    animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.package-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(244, 180, 26, 0.3);
+}
+
+.package-ribbon {
+    position: absolute;
+    top: 20px;
+    right: -35px;
+    background: var(--primary-gold);
+    color: var(--primary-brown);
+    padding: 8px 45px;
+    font-weight: bold;
+    transform: rotate(45deg);
+    z-index: 10;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    font-size: 0.85rem;
+}
+
+.package-ribbon.premium {
+    background: linear-gradient(135deg, #8B4513, #D2691E);
+    color: white;
+}
+
+.package-ribbon.popular {
+    background: linear-gradient(135deg, #DC143C, #FF6347);
+    color: white;
+}
+
+.package-gallery {
+    height: 280px;
+    overflow: hidden;
+    position: relative;
+}
+
+.package-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.package-card:hover .package-gallery img {
+    transform: scale(1.1);
+}
+
+.package-content {
+    padding: 1.5rem;
+}
+
+.package-header {
+    margin-bottom: 1rem;
+}
+
+.package-content h3 {
+    color: var(--primary-brown);
+    font-size: clamp(1.2rem, 3vw, 1.6rem);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.package-badge {
+    background: rgba(244, 180, 26, 0.1);
+    color: var(--primary-gold);
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 0.5rem;
+}
+
+.package-meta {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    flex-wrap: wrap;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.meta-item i {
+    color: var(--primary-gold);
+}
+
+.package-inclusions h5 {
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--primary-brown);
+    margin-bottom: 1rem;
+}
+
+.inclusions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.inclusion-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.inclusion-item i {
+    color: #28a745;
+    font-size: 0.9rem;
+}
+
+/* IMPROVED RESPONSIVE FOOTER & BUTTONS */
+.package-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1.5rem;
+    border-top: 2px solid #f0f0f0;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.package-price {
+    flex: 1 1 auto;
+    min-width: 120px;
+}
+
+.package-price .original-price {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 0.9rem;
+    display: block;
+}
+
+.package-price .current-price {
+    color: var(--primary-gold);
+    font-size: clamp(1.5rem, 3vw, 1.8rem);
+    font-weight: bold;
+    display: block;
+}
+
+.package-price .price-note {
+    color: #666;
+    font-size: 0.85rem;
+    display: block;
+}
+
+/* Button Container */
+.package-footer > div:last-child {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    flex: 0 1 auto;
+}
+
+/* Button Styles */
+.btn-primary-custom {
+    background: var(--primary-gold);
+    color: var(--primary-brown);
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s;
+    white-space: nowrap;
+    font-size: 0.9rem;
+    flex: 0 1 auto;
+    min-width: 120px;
+}
+
+.btn-primary-custom:hover {
+    background: var(--light-gold);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(244, 180, 26, 0.4);
+}
+
+.btn-details {
+    background: transparent;
+    color: var(--primary-brown);
+    border: 2px solid var(--primary-brown);
+    padding: 0.6rem 1.25rem;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all 0.3s;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    flex: 0 1 auto;
+    min-width: 100px;
+    margin-top: 0 !important;
+}
+
+.btn-details:hover {
+    background: var(--primary-brown);
+    color: white;
+}
+
+/* Mobile Responsive - Below 576px */
+@media (max-width: 576px) {
+    .package-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .package-price {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    
+    .package-footer > div:last-child {
+        width: 100%;
+        justify-content: stretch;
+        gap: 0.75rem;
+    }
+    
+    .btn-primary-custom,
+    .btn-details {
+        flex: 1 1 calc(50% - 0.375rem);
+        min-width: 0;
+        text-align: center;
+        padding: 0.7rem 1rem;
+        font-size: 0.85rem;
+    }
+}
+
+/* Small Mobile - Below 400px */
+@media (max-width: 400px) {
+    .package-footer > div:last-child {
+        flex-direction: column;
+    }
+    
+    .btn-primary-custom,
+    .btn-details {
+        width: 100%;
+        flex: 1 1 100%;
+    }
+}
+
+/* Tablet - 576px to 768px */
+@media (min-width: 576px) and (max-width: 768px) {
+    .package-footer {
+        gap: 0.75rem;
+    }
+    
+    .btn-primary-custom,
+    .btn-details {
+        padding: 0.65rem 1.2rem;
+        font-size: 0.85rem;
+    }
+}
+
+/* Large Desktop - Above 1200px */
+@media (min-width: 1200px) {
+    .package-footer > div:last-child {
+        gap: 0.75rem;
+    }
+    
+    .btn-primary-custom {
+        padding: 0.75rem 1.75rem;
+        font-size: 0.95rem;
+    }
+    
+    .btn-details {
+        padding: 0.65rem 1.5rem;
+        font-size: 0.95rem;
+    }
+}
+
+        /* Custom Package Section */
+        .custom-package {
+            padding: 20px 0;
+            background: linear-gradient(135deg, var(--primary-brown), var(--dark-brown));
+            color: white;
+        }
+
+        .custom-package .section-title h2,
+        .custom-package .section-title p {
+            color: white;
+        }
+
+        .custom-form {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 2rem;
+            border: 2px solid rgba(255,255,255,0.2);
+        }
+
+        .custom-form .form-control,
+        .custom-form .form-select {
+            background: rgba(255,255,255,0.9);
+            border: none;
+            padding: 0.75rem 1rem;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+        }
+
+        .custom-form label {
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .budget-range {
+            padding: 1.5rem;
+            background: rgba(255,255,255,0.05);
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+        }
+
+        .budget-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .budget-option {
+            padding: 1rem;
+            background: rgba(255,255,255,0.1);
+            border: 2px solid rgba(255,255,255,0.2);
+            border-radius: 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .budget-option:hover,
+        .budget-option.selected {
+            background: var(--primary-gold);
+            color: var(--primary-brown);
+            border-color: var(--primary-gold);
+        }
+
+        /* Add-ons Section */
+        .addons-section {
+            padding: 4rem 0;
+            background: white;
+        }
+
+        .addon-card {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s;
+            height: 100%;
+            border: 2px solid transparent;
+        }
+
+        .addon-card:hover {
+            border-color: var(--primary-gold);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(244, 180, 26, 0.2);
+        }
+
+        .addon-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-gold), var(--light-gold));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.25rem;
+            font-size: 2rem;
+            color: var(--primary-brown);
+        }
+
+        .addon-card h5 {
+            color: var(--primary-brown);
+            font-weight: bold;
+            margin-bottom: 1rem;
+            font-size: clamp(1rem, 2vw, 1.25rem);
+        }
+
+        .addon-card p {
+            color: #666;
+            margin-bottom: 1.25rem;
+        }
+
+        .addon-price {
+            color: var(--primary-gold);
+            font-size: 1.4rem;
+            font-weight: bold;
+        }
+
+        /* Seasonal Packages */
+        .seasonal-packages {
+            padding: 4rem 0;
+            background: #f8f9fa;
+        }
+
+        .seasonal-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            height: 100%;
+        }
+
+        .seasonal-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(244, 180, 26, 0.3);
+        }
+
+        .seasonal-image {
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .seasonal-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s;
+        }
+
+        .seasonal-card:hover .seasonal-image img {
+            transform: scale(1.1);
+        }
+
+        .seasonal-tag {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: var(--primary-gold);
+            color: var(--primary-brown);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .seasonal-content {
+            padding: 1.5rem;
+        }
+
+        .seasonal-content h4 {
+            color: var(--primary-brown);
+            font-weight: bold;
+            margin-bottom: 1rem;
+            font-size: clamp(1.2rem, 2vw, 1.5rem);
+        }
+
+        .seasonal-content p {
+            color: #666;
+            margin-bottom: 1.25rem;
+        }
+
+        .seasonal-features {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 1.5rem;
+        }
+
+        .seasonal-features li {
+            padding: 0.5rem 0;
+            color: #555;
+            display: flex;
+            align-items: center;
+        }
+
+        .seasonal-features li i {
+            color: var(--primary-gold);
+            margin-right: 0.75rem;
+        }
+
+        /* Modal */
+        .modal-content {
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, var(--primary-brown), var(--dark-brown));
+            color: white;
+            border: none;
+            padding: 1.5rem 2rem;
+        }
+
+        .modal-header h5 {
+            font-weight: bold;
+        }
+
+        .modal-body {
+            padding: 2rem;
+        }
+
+        .itinerary-item {
+            display: flex;
+            gap: 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .itinerary-time {
+            background: var(--primary-gold);
+            color: var(--primary-brown);
+            padding: 0.75rem 1.25rem;
+            border-radius: 10px;
+            font-weight: bold;
+            min-width: 100px;
+            text-align: center;
+            height: fit-content;
+        }
+
+        .itinerary-content h6 {
+            color: var(--primary-brown);
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .itinerary-content p {
+            color: #666;
+            margin: 0;
+        }
+
+        .inclusion-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .inclusion-list li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #f0f0f0;
+            display: flex;
+            align-items: center;
+        }
+
+        .inclusion-list li:last-child {
+            border-bottom: none;
+        }
+
+        .inclusion-list li i {
+            margin-right: 0.75rem;
+            font-size: 1.1rem;
+        }
+
+        .inclusion-list li.included i {
+            color: #28a745;
+        }
+
+        .inclusion-list li.excluded i {
+            color: #dc3545;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-brown);
+            color: white;
+            padding: 60px 0 20px;
+        }
+        
+        .footer-column h4 {
+            color: var(--primary-gold);
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-column ul li a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li a:hover {
+            color: var(--primary-gold);
+        }
+        
+        .footer-social {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .footer-social a {
+            text-decoration: none;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: all 0.3s;
+        }
+        
+        .footer-social a:hover {
+            background: var(--primary-gold);
+            color: var(--primary-brown);
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            margin-top: 10px;
+            border-top: 2px solid rgb(255, 255, 255);
+            text-align: center;
+        }
+        
+        .footer-bottom p {
+            margin: 5px 0;
+            opacity: 0.8;
+        }
+
+        /* WhatsApp Float */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 30px;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            z-index: 1000;
+            cursor: pointer;
+            transition: all 0.3s;
+            animation: pulse 2s infinite;
+            text-decoration: none;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.7);
+            color: white;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 991px) {
+            .navbar-nav {
+                text-align: center;
+                padding: 1rem 0;
+            }
+
+            .navbar-nav .nav-item {
+                margin: 0.5rem 0;
+            }
+
+            .filter-section {
+                padding: 1.5rem 0;
+            }
+
+            .package-footer {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .package-footer > div {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar-logo {
+                width: 60px;
+                height: 60px;
+            }
+            
+            .page-hero {
+                height: 250px;
+                margin-top: 80px;
+            }
+            
+            .page-hero h1 {
+                font-size: 2rem;
+            }
+        }    
+
+        @media (max-width: 767px) {
+            .page-hero {
+                height: 250px;
+                margin-top: 70px;
+            }
+            
+            .page-hero h1 {
+                font-size: 1.5rem;
+            }
+
+            .inclusions-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .budget-options {
+                grid-template-columns: 1fr;
+            }
+
+            .custom-form {
+                padding: 1.5rem;
+            }
+
+            .itinerary-item {
+                flex-direction: column;
+            }
+
+            .itinerary-time {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 575px) {
+            .whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <div class="navbar-logo">
+                    <img src="images/logo.png" alt="BLC Desert Safari">
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="packages.html">Packages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item ms-3">
+                        <button class="btn btn-book-now" onclick="bookNowWhatsApp()">Book Now</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero with Breadcrumb -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Our Packages</h1>
+            <div class="breadcrumb-custom">
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Contact Us</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Grid -->
+    <!-- Packages Section -->
+    <section id="packages" class="packages-section">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h2>Our Safari Packages</h2>
+                <p>Choose from our carefully curated desert experiences</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons text-center mb-5" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All Packages</button>
+                <button class="filter-btn" data-filter="half-day">Half Day</button>
+                <button class="filter-btn" data-filter="full-day">Full Day</button>
+                <button class="filter-btn" data-filter="multi-day">Multi-Day</button>
+                <button class="filter-btn" data-filter="budget">Budget</button>
+                <button class="filter-btn" data-filter="premium">Premium</button>
+            </div>
+
+<!-- Packages Grid -->
+            <div class="row g-4 packages-grid">
+
+                <!-- Package 1: Golden Sunrise Safari -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="package-card show" data-category="half-day">
+                        <div class="package-gallery">
+                            <img src="images/package-hero.jpeg" alt="Golden Sunrise Safari">
+                        </div>
+                        <div class="package-content">
+                            <div class="package-header">
+                                <h3>Golden Sunrise Safari</h3>
+                                <span class="package-badge">Half Day</span>
+                            </div>
+                            <div class="package-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>3-4 Hours</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>2-8 People</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.8/5</span>
+                                </div>
+                            </div>
+                            <div class="package-inclusions">
+                                <h5><i class="fas fa-check-circle"></i> What's Included</h5>
+                                <div class="inclusions-grid">
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Camel Ride</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Sunrise View</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Breakfast</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Photography</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Pickup & Drop</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Guide Service</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    <span class="current-price">Contact Us</span>
+                                    <span class="price-note">for pricing</span>
+                                </div>
+                                <div>
+                                    <button class="btn btn-primary-custom" onclick="bookPackage('Golden Sunrise Safari', 'Contact')">Book Now</button>
+                                    <button class="btn btn-details mt-2" onclick="showDetails('sunrise')">Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 2: Royal Desert Evening -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="package-card show" data-category="half-day">
+                        <div class="package-ribbon popular">Most Popular</div>
+                        <div class="package-gallery">
+                            <img src="images/evening-camp.jpeg" alt="Royal Desert Evening">
+                        </div>
+                        <div class="package-content">
+                            <div class="package-header">
+                                <h3>Royal Desert Evening</h3>
+                                <span class="package-badge">Half Day</span>
+                            </div>
+                            <div class="package-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>4-5 Hours</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>2-10 People</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>5.0/5</span>
+                                </div>
+                            </div>
+                            <div class="package-inclusions">
+                                <h5><i class="fas fa-check-circle"></i> What's Included</h5>
+                                <div class="inclusions-grid">
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Camel Safari</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Jeep Safari</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Cultural Program</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Sunset View</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Dinner Buffet</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Bonfire</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    <span class="current-price">Contact Us</span>
+                                    <span class="price-note">for pricing</span>
+                                </div>
+                                <div>
+                                    <button class="btn btn-primary-custom" onclick="bookPackage('Royal Desert Evening', 'Contact')">Book Now</button>
+                                    <button class="btn btn-details mt-2" onclick="showDetails('evening')">Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 3: Overnight Desert Camp -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="package-card show" data-category="multi-day premium">
+                        <div class="package-ribbon premium">Premium</div>
+                        <div class="package-gallery">
+                            <img src="images/overnight.jpeg" alt="Overnight Desert Camp">
+                        </div>
+                        <div class="package-content">
+                            <div class="package-header">
+                                <h3>Overnight Desert Camp</h3>
+                                <span class="package-badge">1N/2D</span>
+                            </div>
+                            <div class="package-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>18-20 Hours</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>2-6 People</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.8/5</span>
+                                </div>
+                            </div>
+                            <div class="package-inclusions">
+                                <h5><i class="fas fa-check-circle"></i> What's Included</h5>
+                                <div class="inclusions-grid">
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Luxury Tent</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>All Safaris</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>3 Meals</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Cultural Show</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Stargazing</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Bonfire Night</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    <span class="current-price">Contact Us</span>
+                                    <span class="price-note">for pricing</span>
+                                </div>
+                                <div>
+                                    <button class="btn btn-primary-custom" onclick="bookPackage('Overnight Desert Camp', 'Contact')">Book Now</button>
+                                    <button class="btn btn-details mt-2" onclick="showDetails('overnight')">Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 4: City Tour + Safari Combo -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="package-card show" data-category="full-day">
+                        <div class="package-gallery">
+                            <img src="images/city+safari.jpeg" alt="City Tour Safari Combo">
+                        </div>
+                        <div class="package-content">
+                            <div class="package-header">
+                                <h3>City Tour + Safari Combo</h3>
+                                <span class="package-badge">Full Day</span>
+                            </div>
+                            <div class="package-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>8-10 Hours</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>2-8 People</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.7/5</span>
+                                </div>
+                            </div>
+                            <div class="package-inclusions">
+                                <h5><i class="fas fa-check-circle"></i> What's Included</h5>
+                                <div class="inclusions-grid">
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Fort Visit</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Haveli Tours</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Gadisar Lake</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Desert Safari</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Lunch & Dinner</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Guide Service</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    <span class="current-price">Contact Us</span>
+                                    <span class="price-note">for pricing</span>
+                                </div>
+                                <div>
+                                    <button class="btn btn-primary-custom" onclick="bookPackage('City Tour Safari Combo', 'Contact')">Book Now</button>
+                                    <button class="btn btn-details mt-2" onclick="showDetails('combo')">Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 5: Budget Traveler Special -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="package-card show" data-category="half-day budget">
+                        <div class="package-gallery">
+                            <img src="images/budget.jpeg" alt="Budget Traveler Special">
+                        </div>
+                        <div class="package-content">
+                            <div class="package-header">
+                                <h3>Budget Traveler Special</h3>
+                                <span class="package-badge">Budget</span>
+                            </div>
+                            <div class="package-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>2-3 Hours</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>2-10 People</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.6/5</span>
+                                </div>
+                            </div>
+                            <div class="package-inclusions">
+                                <h5><i class="fas fa-check-circle"></i> What's Included</h5>
+                                <div class="inclusions-grid">
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Camel Ride</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Sunset/Sunrise</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Tea & Snacks</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Photo Stops</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Basic Guide</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Transport</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    <span class="current-price">Contact Us</span>
+                                    <span class="price-note">for pricing</span>
+                                </div>
+                                <div>
+                                    <button class="btn btn-primary-custom" onclick="bookPackage('Budget Traveler Special', 'Contact')">Book Now</button>
+                                    <button class="btn btn-details mt-2" onclick="showDetails('budget')">Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 6: Luxury Desert Experience -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="package-card show" data-category="multi-day premium">
+                        <div class="package-ribbon premium">Luxury</div>
+                        <div class="package-gallery">
+                            <img src="images/luxury-desert.jpeg" alt="Luxury Desert Experience">
+                        </div>
+                        <div class="package-content">
+                            <div class="package-header">
+                                <h3>Luxury Desert Experience</h3>
+                                <span class="package-badge">2N/3D</span>
+                            </div>
+                            <div class="package-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>3 Days</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>2-4 People</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>5.0/5</span>
+                                </div>
+                            </div>
+                            <div class="package-inclusions">
+                                <h5><i class="fas fa-check-circle"></i> What's Included</h5>
+                                <div class="inclusions-grid">
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Luxury Camp</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>All Activities</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Gourmet Meals</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Private Tours</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Spa Services</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Premium Vehicles</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    <span class="current-price">Contact Us</span>
+                                    <span class="price-note">for pricing</span>
+                                </div>
+                                <div>
+                                    <button class="btn btn-primary-custom" onclick="bookPackage('Luxury Desert Experience', 'Contact')">Book Now</button>
+                                    <button class="btn btn-details mt-2" onclick="showDetails('luxury')">Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 7: Tanot Border Tour -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="package-card show" data-category="full-day">
+                        <div class="package-gallery">
+                            <img src="images/tanot-longewala.jpeg" alt="Tanot Border Tour">
+                        </div>
+                        <div class="package-content">
+                            <div class="package-header">
+                                <h3>Tanot & Longewala Tour</h3>
+                                <span class="package-badge">Full Day</span>
+                            </div>
+                            <div class="package-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>10-12 Hours</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>4-8 People</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.8/5</span>
+                                </div>
+                            </div>
+                            <div class="package-inclusions">
+                                <h5><i class="fas fa-check-circle"></i> What's Included</h5>
+                                <div class="inclusions-grid">
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Tanot Mata</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Longewala</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>War Museum</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>AC Vehicle</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Lunch</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Guide</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    <span class="current-price">Contact Us</span>
+                                    <span class="price-note">for pricing</span>
+                                </div>
+                                <div>
+                                    <button class="btn btn-primary-custom" onclick="bookPackage('Tanot Border Tour', 'Contact')">Book Now</button>
+                                    <button class="btn btn-details mt-2" onclick="showDetails('tanot')">Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 8: Family Fun Package -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="package-card show" data-category="full-day">
+                        <div class="package-gallery">
+                            <img src="images/family-fun.jpeg" alt="Family Fun Package">
+                        </div>
+                        <div class="package-content">
+                            <div class="package-header">
+                                <h3>Family Fun Package</h3>
+                                <span class="package-badge">Full Day</span>
+                            </div>
+                            <div class="package-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>6-8 Hours</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>4-10 People</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.9/5</span>
+                                </div>
+                            </div>
+                            <div class="package-inclusions">
+                                <h5><i class="fas fa-check-circle"></i> What's Included</h5>
+                                <div class="inclusions-grid">
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Kid-Friendly</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Camel Rides</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Sand Activities</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Cultural Show</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Meals</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Safety Gear</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    <span class="current-price">Contact Us</span>
+                                    <span class="price-note">for pricing</span>
+                                </div>
+                                <div>
+                                    <button class="btn btn-primary-custom" onclick="bookPackage('Family Fun Package', 'Contact')">Book Now</button>
+                                    <button class="btn btn-details mt-2" onclick="showDetails('family')">Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 9: Adventure Seekers -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="package-card show" data-category="full-day">
+                        <div class="package-gallery">
+                            <img src="images/advemture.jpeg" alt="Adventure Seekers">
+                        </div>
+                        <div class="package-content">
+                            <div class="package-header">
+                                <h3>Adventure Seekers</h3>
+                                <span class="package-badge">Full Day</span>
+                            </div>
+                            <div class="package-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>8-9 Hours</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>2-6 People</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>4.7/5</span>
+                                </div>
+                            </div>
+                            <div class="package-inclusions">
+                                <h5><i class="fas fa-check-circle"></i> What's Included</h5>
+                                <div class="inclusions-grid">
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Dune Bashing</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Quad Biking</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Parasailing</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Camel Safari</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Meals & Snacks</span>
+                                    </div>
+                                    <div class="inclusion-item">
+                                        <i class="fas fa-check"></i>
+                                        <span>Safety Equipment</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="package-footer">
+                                <div class="package-price">
+                                    <span class="current-price">Contact Us</span>
+                                    <span class="price-note">for pricing</span>
+                                </div>
+                                <div>
+                                    <button class="btn btn-primary-custom" onclick="bookPackage('Adventure Seekers', 'Contact')">Book Now</button>
+                                    <button class="btn btn-details mt-2" onclick="showDetails('adventure')">Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Custom Package Section -->
+    <section class="custom-package">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Create Your Custom Package</h2>
+                <p>Tell us your preferences and we'll design the perfect desert experience</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="custom-form" data-aos="fade-up" data-aos-delay="200">
+                        <form onsubmit="submitCustomPackage(event)">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label>Your Name *</label>
+                                    <input type="text" class="form-control" required placeholder="Enter your name">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label>Email Address *</label>
+                                    <input type="email" class="form-control" required placeholder="your@email.com">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label>Phone Number *</label>
+                                    <input type="tel" class="form-control" required placeholder="+91 XXXXXXXXXX">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label>Number of People *</label>
+                                    <input type="number" class="form-control" required min="1" placeholder="How many?">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label>Preferred Date</label>
+                                    <input type="date" class="form-control">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label>Duration</label>
+                                    <select class="form-select">
+                                        <option value="">Select Duration</option>
+                                        <option value="half-day">Half Day (3-4 hours)</option>
+                                        <option value="full-day">Full Day (8-10 hours)</option>
+                                        <option value="overnight">Overnight (1N/2D)</option>
+                                        <option value="2-nights">2 Nights / 3 Days</option>
+                                        <option value="custom">Custom Duration</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="budget-range">
+                                <label>Budget Range (Per Person)</label>
+                                <div class="budget-options">
+                                    <div class="budget-option" onclick="selectBudget(this, 'Under ₹1,500')">
+                                        <i class="fas fa-wallet"></i>
+                                        <div><strong>Under ₹1,500</strong></div>
+                                        <small>Budget Friendly</small>
+                                    </div>
+                                    <div class="budget-option" onclick="selectBudget(this, '₹1,500 - ₹3,000')">
+                                        <i class="fas fa-money-bill-wave"></i>
+                                        <div><strong>₹1,500 - ₹3,000</strong></div>
+                                        <small>Standard</small>
+                                    </div>
+                                    <div class="budget-option" onclick="selectBudget(this, '₹3,000 - ₹6,000')">
+                                        <i class="fas fa-coins"></i>
+                                        <div><strong>₹3,000 - ₹6,000</strong></div>
+                                        <small>Premium</small>
+                                    </div>
+                                    <div class="budget-option" onclick="selectBudget(this, 'Above ₹6,000')">
+                                        <i class="fas fa-gem"></i>
+                                        <div><strong>Above ₹6,000</strong></div>
+                                        <small>Luxury</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label>Interests & Preferences</label>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-check mb-2">
+                                            <input class="form-check-input" type="checkbox" id="camel">
+                                            <label class="form-check-label" for="camel">Camel Safari</label>
+                                        </div>
+                                        <div class="form-check mb-2">
+                                            <input class="form-check-input" type="checkbox" id="jeep">
+                                            <label class="form-check-label" for="jeep">Jeep Safari</label>
+                                        </div>
+                                        <div class="form-check mb-2">
+                                            <input class="form-check-input" type="checkbox" id="cultural">
+                                            <label class="form-check-label" for="cultural">Cultural Program</label>
+                                        </div>
+                                        <div class="form-check mb-2">
+                                            <input class="form-check-input" type="checkbox" id="camping">
+                                            <label class="form-check-label" for="camping">Desert Camping</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-check mb-2">
+                                            <input class="form-check-input" type="checkbox" id="city">
+                                            <label class="form-check-label" for="city">City Sightseeing</label>
+                                        </div>
+                                        <div class="form-check mb-2">
+                                            <input class="form-check-input" type="checkbox" id="food">
+                                            <label class="form-check-label" for="food">Traditional Food</label>
+                                        </div>
+                                        <div class="form-check mb-2">
+                                            <input class="form-check-input" type="checkbox" id="photo">
+                                            <label class="form-check-label" for="photo">Photography</label>
+                                        </div>
+                                        <div class="form-check mb-2">
+                                            <input class="form-check-input" type="checkbox" id="adventure">
+                                            <label class="form-check-label" for="adventure">Adventure Activities</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label>Additional Requirements</label>
+                                <textarea class="form-control" rows="4" placeholder="Tell us about any special requests..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary-custom w-100 py-3">
+                                <i class="fab fa-whatsapp"></i> Submit Custom Package Request
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add-ons Section -->
+    <section class="addons-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Enhance Your Experience</h2>
+                <p>Add extra services to make your trip even more memorable</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="addon-card">
+                        <div class="addon-icon">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h5>Professional Photography</h5>
+                        <p>Capture your memories with a professional photographer. Get 100+ edited photos.</p>
+                        <div class="addon-price">+ ₹1,500</div>
+                        <button class="btn btn-primary-custom mt-3" onclick="addAddon('Professional Photography')">Add</button>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="addon-card">
+                        <div class="addon-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h5>Special Meals</h5>
+                        <p>Upgrade to premium dining with multi-cuisine buffet and Rajasthani thali.</p>
+                        <div class="addon-price">+ ₹800</div>
+                        <button class="btn btn-primary-custom mt-3" onclick="addAddon('Special Meals')">Add</button>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="addon-card">
+                        <div class="addon-icon">
+                            <i class="fas fa-birthday-cake"></i>
+                        </div>
+                        <h5>Celebration Setup</h5>
+                        <p>Special arrangements for birthdays, anniversaries with cake and decoration.</p>
+                        <div class="addon-price">+ ₹2,000</div>
+                        <button class="btn btn-primary-custom mt-3" onclick="addAddon('Celebration Setup')">Add</button>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="addon-card">
+                        <div class="addon-icon">
+                            <i class="fas fa-horse-head"></i>
+                        </div>
+                        <h5>Extended Camel Ride</h5>
+                        <p>Additional 2 hours of camel safari through remote desert locations.</p>
+                        <div class="addon-price">+ ₹600</div>
+                        <button class="btn btn-primary-custom mt-3" onclick="addAddon('Extended Camel Ride')">Add</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seasonal Packages -->
+    <section class="seasonal-packages">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Seasonal & Festival Packages</h2>
+                <p>Special packages for festivals and different seasons</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="seasonal-card">
+                        <div class="seasonal-image">
+                            <img src="https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=800" alt="Desert Festival">
+                            <div class="seasonal-tag">Festival Special</div>
+                        </div>
+                        <div class="seasonal-content">
+                            <h4>Desert Festival Package</h4>
+                            <p>Experience the vibrant Desert Festival with folk performances, camel races, and cultural activities.</p>
+                            <ul class="seasonal-features">
+                                <li><i class="fas fa-calendar"></i> Available in January-February</li>
+                                <li><i class="fas fa-music"></i> Live Cultural Performances</li>
+                                <li><i class="fas fa-trophy"></i> Camel Races & Competitions</li>
+                                <li><i class="fas fa-hotel"></i> Premium Accommodation</li>
+                                <li><i class="fas fa-utensils"></i> All Meals Included</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+                                <div>
+                                    <strong style="color: var(--primary-gold); font-size: 1.5rem;">₹5,999</strong>
+                                    <span style="color: #666;"> / person</span>
+                                </div>
+                                <button class="btn btn-primary-custom" onclick="bookPackage('Desert Festival Package', '5999')">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="seasonal-card">
+                        <div class="seasonal-image">
+                            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800" alt="Winter Special">
+                            <div class="seasonal-tag">Winter Special</div>
+                        </div>
+                        <div class="seasonal-content">
+                            <h4>Winter Wonderland Package</h4>
+                            <p>Enjoy perfect weather with extended safari hours, bonfire nights and cozy desert camping under the stars.</p>
+                            <ul class="seasonal-features">
+                                <li><i class="fas fa-snowflake"></i> Available November-February</li>
+                                <li><i class="fas fa-fire"></i> Extended Bonfire Sessions</li>
+                                <li><i class="fas fa-moon"></i> Stargazing Experience</li>
+                                <li><i class="fas fa-campground"></i> Heated Luxury Tents</li>
+                                <li><i class="fas fa-coffee"></i> Hot Beverages & Snacks</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+                                <div>
+                                    <strong style="color: var(--primary-gold); font-size: 1.5rem;">₹4,499</strong>
+                                    <span style="color: #666;"> / person</span>
+                                </div>
+                                <button class="btn btn-primary-custom" onclick="bookPackage('Winter Wonderland Package', '4499')">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Package Details Modal -->
+    <div class="modal fade" id="packageModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle">Package Details</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="modalBody">
+                    <!-- Content loaded dynamically -->
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary-custom" onclick="bookFromModal()">Book This Package</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-column">
+                        <h4><i class="fas fa-sun"></i> BLC Desert Safari</h4>
+                        <p style="color: rgba(255,255,255,0.8); line-height: 1.8;">Experience the magic of Jaisalmer desert with authentic cultural programs, thrilling safaris, and unforgettable memories.</p>
+                        <div class="footer-social">
+                            <a href="https://www.facebook.com/share/1GAUynHXZp/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/blcjaisalmertour/" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://wa.me/919216595859" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<a href="https://twitter.com" target="_blank" aria-label="X (Twitter)">
+    <i class="fa-brands fa-x-twitter"></i>
+</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="packages.html">Packages</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-column">
+                        <h4>Our Services</h4>
+                        <ul>
+                            <li><a href="#" onclick="contactWhatsApp('Desert Safari Tours')">Desert Safari Tours</a></li>
+                            <li><a href="#" onclick="contactWhatsApp('Camel Rides')">Camel Rides</a></li>
+                            <li><a href="#" onclick="callNow()">Cab Services</a></li>
+                            <li><a href="#" onclick="contactWhatsApp('Cultural Programs')">Cultural Programs</a></li>
+                            <li><a href="#" onclick="contactWhatsApp('Camping')">Camping</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-column">
+                        <h4>Contact Info</h4>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt" style="color: var(--primary-gold);"></i> 43, Rajputo ka Vasss, Village Damodara Sam Road.</li>
+                            <li><a href="tel:+919216595859"><i class="fas fa-phone" style="color: var(--primary-gold);"></i> +91 9216595859</a></li>
+                            <li><a href="mailto:blcdesertsafari@gmail.com"><i class="fas fa-envelope" style="color: var(--primary-gold);"></i> blcdesertsafari@gmail.com</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 BLC Desert Safari Jaisalmer. All Rights Reserved.</p>
+                <p>Developed by <a href="https://maharishidigitalhub.com" target="_blank" style="color: var(--primary-gold); text-decoration: none; font-weight: bold;">Maharishi Digital Hub</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919216595859?text=Hello%20BLC%20Desert%20Safari%2C%20I%20want%20to%20know%20more%20about%20your%20packages" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        // Preloader
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('preloader').style.opacity = '0';
+                setTimeout(function() {
+                    document.getElementById('preloader').style.display = 'none';
+                }, 500);
+            }, 1000);
+        });
+
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Filter Functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const packageCards = document.querySelectorAll('.package-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+
+                const filter = this.getAttribute('data-filter');
+
+                packageCards.forEach(card => {
+                    card.classList.remove('show');
+                    
+                    setTimeout(() => {
+                        if (filter === 'all') {
+                            card.classList.add('show');
+                        } else {
+                            const categories = card.getAttribute('data-category');
+                            if (categories && categories.includes(filter)) {
+                                card.classList.add('show');
+                            }
+                        }
+                    }, 100);
+                });
+            });
+        });
+
+        // Budget Selection
+        let selectedBudget = '';
+        function selectBudget(element, budget) {
+            document.querySelectorAll('.budget-option').forEach(opt => {
+                opt.classList.remove('selected');
+            });
+            element.classList.add('selected');
+            selectedBudget = budget;
+        }
+
+        // WhatsApp Functions
+        function bookNowWhatsApp() {
+            const message = encodeURIComponent('Hello BLC Desert Safari, I want to book a desert safari package. Please share the details.');
+            window.open(`https://wa.me/919216595859?text=${message}`, '_blank');
+        }
+
+        function contactWhatsApp(service = 'General Inquiry') {
+            const message = encodeURIComponent(`Hello BLC Desert Safari, I'm interested in: ${service}. Please provide more information.`);
+            window.open(`https://wa.me/919216595859?text=${message}`, '_blank');
+        }
+
+        function bookPackage(packageName, price) {
+            const message = encodeURIComponent(`Hello BLC Desert Safari,
+
+I want to book the following package:
+Package: ${packageName}
+Price: ₹${price} per person
+
+Please share the booking details and availability.`);
+            window.open(`https://wa.me/919216595859?text=${message}`, '_blank');
+        }
+
+        function addAddon(addonName) {
+            const message = encodeURIComponent(`Hello BLC Desert Safari,
+
+I want to add this service to my package:
+Add-on: ${addonName}
+
+Please provide pricing and availability details.`);
+            window.open(`https://wa.me/919216595859?text=${message}`, '_blank');
+        }
+
+        function callNow() {
+            window.location.href = 'tel:+919216595859';
+        }
+
+        // Custom Package Submission
+        function submitCustomPackage(event) {
+            event.preventDefault();
+            const formData = new FormData(event.target);
+            const message = encodeURIComponent(`Hello BLC Desert Safari,
+
+I would like to create a custom package with the following details:
+
+Budget: ${selectedBudget || 'Not specified'}
+
+Please contact me to discuss further details.`);
+            window.open(`https://wa.me/919216595859?text=${message}`, '_blank');
+        }
+
+        // Package Details Modal
+        const packageDetails = {
+            sunrise: {
+                title: 'Golden Sunrise Safari',
+                itinerary: [
+                    { time: '5:30 AM', title: 'Hotel Pickup', desc: 'Pick up from your hotel in Jaisalmer' },
+                    { time: '6:00 AM', title: 'Sunrise Point', desc: 'Witness breathtaking sunrise over golden dunes' },
+                    { time: '6:30 AM', title: 'Camel Safari', desc: '1-hour camel ride through desert landscape' },
+                    { time: '7:30 AM', title: 'Breakfast', desc: 'Traditional Rajasthani breakfast with tea' },
+                    { time: '8:30 AM', title: 'Photography', desc: 'Professional photos in desert setting' },
+                    { time: '9:00 AM', title: 'Return', desc: 'Drop back to your hotel' }
+                ],
+                included: ['Camel ride (1 hour)', 'Sunrise viewing', 'Breakfast & tea', 'Professional guide', 'Hotel pickup & drop', 'Photography assistance'],
+                excluded: ['Personal expenses', 'Tips & gratuities', 'Travel insurance']
+            },
+            evening: {
+                title: 'Royal Desert Evening',
+                itinerary: [
+                    { time: '4:00 PM', title: 'Hotel Pickup', desc: 'Pick up from your hotel' },
+                    { time: '4:30 PM', title: 'Jeep Safari', desc: 'Thrilling dune bashing experience' },
+                    { time: '5:30 PM', title: 'Camel Ride', desc: 'Traditional camel safari at sunset' },
+                    { time: '6:30 PM', title: 'Cultural Program', desc: 'Folk dance & music performance' },
+                    { time: '7:30 PM', title: 'Dinner', desc: 'Traditional Rajasthani dinner buffet' },
+                    { time: '8:30 PM', title: 'Bonfire', desc: 'Bonfire with music under the stars' },
+                    { time: '9:00 PM', title: 'Return', desc: 'Drop back to hotel' }
+                ],
+                included: ['Jeep safari', 'Camel ride', 'Cultural program', 'Dinner buffet', 'Bonfire', 'Hotel transfers', 'Guide service'],
+                excluded: ['Alcoholic beverages', 'Personal expenses', 'Tips']
+            },
+            overnight: {
+                title: 'Overnight Desert Camp',
+                itinerary: [
+                    { time: 'Day 1 - 4:00 PM', title: 'Pickup & Safari', desc: 'Hotel pickup and jeep safari' },
+                    { time: '5:00 PM', title: 'Camel Ride', desc: 'Sunset camel safari' },
+                    { time: '6:30 PM', title: 'Camp Check-in', desc: 'Check into luxury desert camp' },
+                    { time: '7:00 PM', title: 'Cultural Show', desc: 'Live folk performances' },
+                    { time: '8:00 PM', title: 'Dinner', desc: 'Traditional dinner under stars' },
+                    { time: '9:00 PM', title: 'Bonfire & Stargazing', desc: 'Evening bonfire and stargazing' },
+                    { time: 'Day 2 - 6:00 AM', title: 'Sunrise', desc: 'Wake up to beautiful sunrise' },
+                    { time: '7:00 AM', title: 'Breakfast', desc: 'Fresh breakfast at camp' },
+                    { time: '8:00 AM', title: 'Return', desc: 'Check out and hotel drop' }
+                ],
+                included: ['Luxury tent accommodation', 'All meals (dinner + breakfast)', 'Jeep & camel safari', 'Cultural program', 'Bonfire', 'Stargazing session', 'All transfers'],
+                excluded: ['Lunch', 'Alcoholic drinks', 'Personal expenses']
+            },
+            combo: {
+                title: 'City Tour + Safari Combo',
+                itinerary: [
+                    { time: '9:00 AM', title: 'Hotel Pickup', desc: 'Start of city sightseeing' },
+                    { time: '9:30 AM', title: 'Jaisalmer Fort', desc: 'Explore the living fort' },
+                    { time: '11:00 AM', title: 'Havelis Tour', desc: 'Visit Patwon Ki Haveli & others' },
+                    { time: '12:30 PM', title: 'Lunch Break', desc: 'Lunch at local restaurant' },
+                    { time: '2:00 PM', title: 'Gadisar Lake', desc: 'Visit historic lake & temples' },
+                    { time: '3:30 PM', title: 'Desert Safari', desc: 'Drive to Sam sand dunes' },
+                    { time: '4:30 PM', title: 'Camel Ride', desc: 'Sunset camel safari' },
+                    { time: '6:00 PM', title: 'Cultural Program', desc: 'Folk performances' },
+                    { time: '7:00 PM', title: 'Dinner', desc: 'Traditional dinner' },
+                    { time: '8:30 PM', title: 'Return', desc: 'Drop to hotel' }
+                ],
+                included: ['City sightseeing', 'Fort & haveli entry', 'Desert safari', 'Camel ride', 'Lunch & dinner', 'Cultural show', 'Guide', 'AC vehicle'],
+                excluded: ['Monument photography fees', 'Personal expenses']
+            },
+            budget: {
+                title: 'Budget Traveler Special',
+                itinerary: [
+                    { time: 'Flexible', title: 'Hotel Pickup', desc: 'Pickup as per your preference' },
+                    { time: '1 Hour', title: 'Camel Ride', desc: 'Short camel safari experience' },
+                    { time: '30 Mins', title: 'Sunset View', desc: 'Enjoy desert sunset' },
+                    { time: '30 Mins', title: 'Tea & Snacks', desc: 'Light refreshments' },
+                    { time: 'Flexible', title: 'Return', desc: 'Drop back to hotel' }
+                ],
+                included: ['Camel ride', 'Sunset view', 'Tea & snacks', 'Hotel pickup & drop'],
+                excluded: ['Meals', 'Additional activities', 'Personal expenses']
+            },
+            luxury: {
+                title: 'Luxury Desert Experience',
+                itinerary: [
+                    { time: 'Day 1', title: 'Arrival & Check-in', desc: 'Welcome to luxury camp' },
+                    { time: 'Day 1-3', title: 'All Activities', desc: 'All desert activities included' },
+                    { time: 'Daily', title: 'Gourmet Meals', desc: 'Premium dining experience' },
+                    { time: 'On Request', title: 'Spa Services', desc: 'Relaxing spa treatments' },
+                    { time: 'Daily', title: 'Private Tours', desc: 'Personalized sightseeing' },
+                    { time: 'Day 3', title: 'Check-out', desc: 'Departure with memories' }
+                ],
+                included: ['Luxury camp accommodation', 'All meals & beverages', 'All activities & safaris', 'Spa services', 'Private tours', 'Premium vehicles', 'Dedicated butler service'],
+                excluded: ['Alcoholic beverages', 'Personal shopping']
+            },
+            tanot: {
+                title: 'Tanot & Longewala Tour',
+                itinerary: [
+                    { time: '6:00 AM', title: 'Early Departure', desc: 'Start journey to border' },
+                    { time: '9:00 AM', title: 'Tanot Temple', desc: 'Visit miracle temple' },
+                    { time: '10:30 AM', title: 'War Museum', desc: 'Explore war history' },
+                    { time: '12:00 PM', title: 'Longewala', desc: 'Visit battle site' },
+                    { time: '1:00 PM', title: 'Lunch', desc: 'Packed lunch' },
+                    { time: '2:00 PM', title: 'Return Journey', desc: 'Drive back to city' },
+                    { time: '5:00 PM', title: 'Hotel Drop', desc: 'End of tour' }
+                ],
+                included: ['AC vehicle', 'All entry fees', 'Guide service', 'Lunch', 'Water bottles'],
+                excluded: ['Personal expenses', 'Additional snacks']
+            },
+            family: {
+                title: 'Family Fun Package',
+                itinerary: [
+                    { time: '4:00 PM', title: 'Family Pickup', desc: 'Comfortable pickup' },
+                    { time: '4:30 PM', title: 'Desert Activities', desc: 'Sand activities for kids' },
+                    { time: '5:30 PM', title: 'Camel Rides', desc: 'Safe camel rides' },
+                    { time: '6:30 PM', title: 'Cultural Show', desc: 'Family-friendly performances' },
+                    { time: '7:30 PM', title: 'Dinner', desc: 'Kids menu available' },
+                    { time: '8:30 PM', title: 'Bonfire', desc: 'Fun activities around fire' },
+                    { time: '9:00 PM', title: 'Return', desc: 'Safe drop to hotel' }
+                ],
+                included: ['All activities', 'Safety equipment', 'Meals for all ages', 'First aid kit', 'Experienced guides'],
+                excluded: ['Personal expenses']
+            },
+            adventure: {
+                title: 'Adventure Seekers Package',
+                itinerary: [
+                    { time: '4:00 PM', title: 'Pickup', desc: 'Start adventure' },
+                    { time: '4:30 PM', title: 'Dune Bashing', desc: 'Extreme 4x4 experience' },
+                    { time: '5:30 PM', title: 'Quad Biking', desc: 'Thrilling quad ride' },
+                    { time: '6:30 PM', title: 'Parasailing', desc: 'Aerial desert views' },
+                    { time: '7:30 PM', title: 'Camel Safari', desc: 'Traditional experience' },
+                    { time: '8:30 PM', title: 'Dinner', desc: 'Energy-packed meal' },
+                    { time: '9:30 PM', title: 'Return', desc: 'Drop to hotel' }
+                ],
+                included: ['All adventure activities', 'Safety equipment', 'Professional instructors', 'Meals', 'Insurance'],
+                excluded: ['Personal expenses', 'Video recording']
+            }
+        };
+
+        let currentPackage = '';
+        let currentPrice = '';
+
+        function showDetails(packageId) {
+            const details = packageDetails[packageId];
+            if (!details) return;
+
+            currentPackage = details.title;
+            
+            document.getElementById('modalTitle').textContent = details.title;
+            
+            let html = `
+                <div class="itinerary-section">
+                    <h5 class="mb-4" style="color: var(--primary-brown);"><i class="fas fa-route"></i> Itinerary</h5>
+            `;
+            
+            details.itinerary.forEach(item => {
+                html += `
+                    <div class="itinerary-item">
+                        <div class="itinerary-time">${item.time}</div>
+                        <div class="itinerary-content">
+                            <h6>${item.title}</h6>
+                            <p>${item.desc}</p>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            html += `</div><div class="row mt-4">
+                <div class="col-md-6">
+                    <h5 style="color: var(--primary-brown);"><i class="fas fa-check-circle"></i> Included</h5>
+                    <ul class="inclusion-list">`;
+            
+            details.included.forEach(item => {
+                html += `<li class="included"><i class="fas fa-check-circle"></i> ${item}</li>`;
+            });
+            
+            html += `</ul></div><div class="col-md-6">
+                <h5 style="color: var(--primary-brown);"><i class="fas fa-times-circle"></i> Not Included</h5>
+                <ul class="inclusion-list">`;
+            
+            details.excluded.forEach(item => {
+                html += `<li class="excluded"><i class="fas fa-times-circle"></i> ${item}</li>`;
+            });
+            
+            html += `</ul></div></div>`;
+            
+            document.getElementById('modalBody').innerHTML = html;
+            
+            const modal = new bootstrap.Modal(document.getElementById('packageModal'));
+            modal.show();
+        }
+
+        function bookFromModal() {
+            if (currentPackage) {
+                const modal = bootstrap.Modal.getInstance(document.getElementById('packageModal'));
+                modal.hide();
+                const message = encodeURIComponent(`Hello BLC Desert Safari,
+
+I want to book: ${currentPackage}
+
+Please share the booking details and availability.`);
+                window.open(`https://wa.me/919216595859?text=${message}`, '_blank');
+            }
+        }
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.background = 'rgba(62, 39, 35, 1)';
+            } else {
+                navbar.style.background = 'rgba(62, 39, 35, 0.95)';
+            }
+        });
+    </script>
+</body>
+</html>

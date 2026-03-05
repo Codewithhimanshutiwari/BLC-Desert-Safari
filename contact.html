@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - BLC Desert Safari Jaisalmer | Get in Touch</title>
+    <meta name="description" content="Contact BLC Desert Safari Jaisalmer for bookings and inquiries. Call +91 9216595859 or visit us at Rajputo ka Vas, Jaisalmer, Rajasthan.">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="shortcut icon" href="images/logo.png" type="image/png">
+    
+    <style>
+        :root {
+            --primary-gold: #F4B41A;
+            --primary-brown: #3E2723;
+            --dark-brown: #2C1810;
+            --light-gold: #FFD54F;
+            --text-dark: #212121;
+            overflow-x: hidden;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+            color: var(--text-dark);
+        }
+        
+        /* Preloader */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--primary-brown), var(--dark-brown));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+        
+        .loader {
+            width: 60px;
+            height: 60px;
+            border: 5px solid var(--light-gold);
+            border-top: 5px solid var(--primary-gold);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Navigation */
+        .navbar {
+            background: rgba(62, 39, 35, 0.95) !important;
+            transition: all 0.3s;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        
+        .navbar-brand {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--primary-gold) !important;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .navbar-logo {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-gold), var(--light-gold));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: var(--primary-brown);
+            box-shadow: 0 4px 15px rgba(244, 180, 26, 0.4);
+        }
+        
+        .navbar-logo img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+        }
+        
+        .navbar-nav .nav-link {
+            color: #fff !important;
+            margin: 0 15px;
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s;
+        }
+        
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: var(--primary-gold) !important;
+        }
+        
+        .navbar-nav .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-gold);
+            transition: width 0.3s;
+        }
+
+        .nav-link.active::after {
+            width: 100%;
+        }
+        
+        .navbar-nav .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .btn-book-now {
+            background: linear-gradient(135deg, var(--primary-gold), var(--light-gold));
+            color: var(--primary-brown);
+            padding: 10px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            border: none;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(244, 180, 26, 0.4);
+        }
+        
+        .btn-book-now:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(244, 180, 26, 0.6);
+            color: var(--primary-brown);
+        }
+        
+        /* Page Hero */
+        .page-hero {
+            height: 300px;
+            background: linear-gradient(135deg, rgba(6, 39, 35, 0.2), rgba(44, 24, 16, 0.2)), url('images/contact-banner.jpg') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 100px;
+            position: relative;
+        }
+        
+        .page-hero h1 {
+            font-size: 2.6rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+            animation: fadeInDown 1s ease;
+        }
+        
+        .breadcrumb-custom {
+            background: rgba(57, 49, 49, 0.4);
+            padding: 10px 20px;
+            border-radius: 30px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            animation: fadeInUp 1s ease 0.3s backwards;
+        }
+        
+        .breadcrumb-custom a {
+            color: var(--primary-gold);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .breadcrumb-custom span {
+            color: white;
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Section Styles */
+        .contact-section {
+            padding: 20px 0;
+            background: #f8f9fa;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--primary-brown);
+            margin-bottom: 15px;
+        }
+        
+        .section-title p {
+            color: #666;
+            font-size: 1.1rem;
+        }
+        
+        /* Contact Info Cards */
+        .contact-info-card {
+            background: white;
+            border-radius: 15px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.4s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .contact-info-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--primary-gold), var(--light-gold));
+            opacity: 0;
+            transition: opacity 0.4s;
+            z-index: 0;
+        }
+        
+        .contact-info-card:hover::before {
+            opacity: 0.9;
+        }
+        
+        .contact-info-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(244, 180, 26, 0.3);
+        }
+        
+        .contact-info-card i {
+            font-size: 25px;
+            color: var(--primary-gold);
+            margin-bottom: 20px;
+            transition: all 0.4s;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .contact-info-card:hover i {
+            color: white;
+            transform: scale(1.2);
+        }
+        
+        .contact-info-card h4 {
+            font-size: 1.4rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: var(--primary-brown);
+            transition: color 0.4s;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .contact-info-card:hover h4,
+        .contact-info-card:hover p,
+        .contact-info-card:hover a {
+            color: white !important;
+        }
+        
+        .contact-info-card p,
+        .contact-info-card a {
+            color: #666;
+            line-height: 1.8;
+            transition: color 0.4s;
+            position: relative;
+            z-index: 1;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+        }
+        
+        .contact-info-card a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Contact Form */
+        .contact-form-section {
+            padding: 20px 0;
+            background: white;
+        }
+        
+        .contact-form-wrapper {
+            background: white;
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        
+        .form-control,
+        .form-select {
+            padding: 15px 20px;
+            border-radius: 10px;
+            border: 2px solid #e0e0e0;
+            transition: all 0.3s;
+            font-size: 16px;
+        }
+        
+        .form-control:focus,
+        .form-select:focus {
+            border-color: var(--primary-gold);
+            box-shadow: 0 0 0 0.2rem rgba(244, 180, 26, 0.25);
+        }
+        
+        .btn-submit {
+            background: linear-gradient(135deg, var(--primary-gold), var(--light-gold));
+            color: var(--primary-brown);
+            padding: 15px 50px;
+            border-radius: 30px;
+            font-weight: bold;
+            border: none;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(244, 180, 26, 0.4);
+            font-size: 18px;
+        }
+        
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(244, 180, 26, 0.6);
+        }
+        
+        /* Map Section */
+        .map-section {
+            padding: 20px 0;
+            background: #f8f9fa;
+        }
+        
+        .map-container {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            height: 500px;
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        
+        /* Quick Inquiry Options */
+        .quick-inquiry {
+            padding: 20px 0;
+            background: linear-gradient(135deg, var(--primary-brown), var(--dark-brown));
+            color: white;
+            text-align: center;
+        }
+        
+        .quick-inquiry h2 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .quick-inquiry p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        
+        .inquiry-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .inquiry-btn {
+            padding: 20px 40px;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        
+        .inquiry-btn-whatsapp {
+            background: #25D366;
+            color: white;
+        }
+        
+        .inquiry-btn-phone {
+            background: var(--primary-gold);
+            color: var(--primary-brown);
+        }
+        
+        .inquiry-btn-email {
+            background: white;
+            color: var(--primary-brown);
+        }
+        
+        .inquiry-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        
+        /* Office Gallery */
+        .office-gallery {
+            padding: 20px 0;
+            background: white;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 15px;
+            cursor: pointer;
+            position: relative;
+            height: 250px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(244, 180, 26, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.4s;
+            flex-direction: column;
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        
+        .gallery-overlay i {
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 10px;
+        }
+        
+        .gallery-overlay p {
+            color: white;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--primary-brown);
+            color: white;
+            padding: 60px 0 20px;
+        }
+        
+        .footer-column h4 {
+            color: var(--primary-gold);
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-column ul li a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li a:hover {
+            color: var(--primary-gold);
+        }
+        
+        .footer-social {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .footer-social a {
+            text-decoration: none;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: all 0.3s;
+        }
+        
+        .footer-social a:hover {
+            background: var(--primary-gold);
+            color: var(--primary-brown);
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            margin-top: 10px;
+            border-top: 2px solid rgb(255, 255, 255);
+            text-align: center;
+        }
+        
+        .footer-bottom p {
+            margin: 5px 0;
+            opacity: 0.8;
+        }
+        
+        /* WhatsApp Floating Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 30px;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            z-index: 1000;
+            cursor: pointer;
+            transition: all 0.3s;
+            animation: pulse 2s infinite;
+            text-decoration: none;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.7);
+            color: white;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .navbar-logo,
+            .navbar-logo img {
+                width: 60px;
+                height: 60px;
+            }
+            
+            .page-hero {
+                height: 250px;
+                margin-top: 80px;
+            }
+            
+            .page-hero h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .contact-form-wrapper {
+                padding: 20px 15px;
+            }
+            
+            .inquiry-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .inquiry-btn {
+                justify-content: center;
+            }
+            
+            .map-container {
+                height: 350px;
+            }
+            
+            .contact-section,
+            .contact-form-section,
+            .map-section,
+            .quick-inquiry,
+            .office-gallery {
+                padding: 20px 0;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .navbar-logo,
+            .navbar-logo img {
+                width: 50px;
+                height: 50px;
+            }
+            
+            .page-hero {
+                height: 250px;
+                margin-top: 70px;
+            }
+            
+            .page-hero h1 {
+                font-size: 1.5rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.5rem;
+            }
+            
+            .quick-inquiry h2 {
+                font-size: 1.8rem;
+            }
+            
+            .contact-info-card {
+                padding: 30px 20px;
+            }
+            
+            .contact-form-wrapper {
+                padding: 20px;
+            }
+            
+            .btn-submit {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <div class="navbar-logo">
+                    <img src="images/logo.png" alt="BLC Desert Safari">
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="packages.html">Packages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item ms-3">
+                        <button class="btn btn-book-now" onclick="bookNowWhatsApp()">Book Now</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero with Breadcrumb -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Let's Plan Your Adventure</h1>
+            <div class="breadcrumb-custom">
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Contact Us</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information Cards -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Get In Touch With Us</h2>
+                <p>We're here to help you plan the perfect desert adventure</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Our Location</h4>
+                        <p>43, Rajputo ka Vas<br>Jaisalmer, Rajasthan<br>India - 345001</p>
+                        <a href="https://maps.google.com/?q=43+Rajputo+ka+Vas+Jaisalmer" target="_blank">
+                            <i class="fas fa-directions"></i> Get Directions
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-info-card">
+                        <i class="fas fa-phone-alt"></i>
+                        <h4>Call Us</h4>
+                        <p><strong>Primary:</strong></p>
+                        <a href="tel:+919216595859">+91 9216595859</a>
+                        <p class="mt-3"><strong>Emergency:</strong></p>
+                        <a href="tel:+919216595859">+91 9216595859</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-info-card">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email Us</h4>
+                        <p><strong>General Inquiries:</strong></p>
+                        <a href="mailto:blcdesertsafari@gmail.com">blcdesertsafari@gmail.com</a>
+                        <p class="mt-3"><strong>Bookings:</strong></p>
+                        <a href="mailto:blcdesertsafari@gmail.com">blcdesertsafari@gmail.com</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="contact-info-card">
+                        <i class="fas fa-clock"></i>
+                        <h4>Working Hours</h4>
+                        <p><strong>24/7 Available</strong></p>
+                        <p>Mon - Sun: All Day</p>
+                        <p class="mt-3"><strong>Office Hours:</strong></p>
+                        <p>9:00 AM - 9:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="contact-form-wrapper" data-aos="fade-up">
+                        <div class="section-title">
+                            <h2>Send Us a Message</h2>
+                            <p>Fill out the form below and we'll get back to you as soon as possible</p>
+                        </div>
+                        
+                        <form onsubmit="submitContactForm(event)">
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <label class="form-label">Full Name <span style="color: red;">*</span></label>
+                                    <input type="text" class="form-control" placeholder="Enter your name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Email Address <span style="color: red;">*</span></label>
+                                    <input type="email" class="form-control" placeholder="Enter your email" required>
+                                </div>
+                            </div>
+                            
+                            <div class="row g-4 mt-1">
+                                <div class="col-md-6">
+                                    <label class="form-label">Phone Number <span style="color: red;">*</span></label>
+                                    <input type="tel" class="form-control" placeholder="Enter your phone" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Service Interested In <span style="color: red;">*</span></label>
+                                    <select class="form-select" required>
+                                        <option value="">Choose a service</option>
+                                        <option value="Desert Safari Tours">Desert Safari Tours</option>
+                                        <option value="Camel Rides">Camel Rides</option>
+                                        <option value="Cab Services">Cab Services</option>
+                                        <option value="Cultural Programs">Cultural Programs</option>
+                                        <option value="Camping">Desert Camping</option>
+                                        <option value="Custom Package">Custom Package</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="row g-4 mt-1">
+                                <div class="col-md-6">
+                                    <label class="form-label">Preferred Travel Date</label>
+                                    <input type="date" class="form-control">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Number of People</label>
+                                    <input type="number" class="form-control" placeholder="How many people?" min="1">
+                                </div>
+                            </div>
+                            
+                            <div class="mt-4">
+                                <label class="form-label">Your Message</label>
+                                <textarea class="form-control" rows="5" placeholder="Tell us about your requirements..."></textarea>
+                            </div>
+                            
+                            <div class="text-center mt-4">
+                                <button type="submit" class="btn-submit">
+                                    <i class="fas fa-paper-plane"></i> Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Maps Integration -->
+    <section class="map-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Find Us on Map</h2>
+                <p>Visit our office for personalized tour planning</p>
+            </div>
+            
+            <div class="map-container" data-aos="fade-up" data-aos-delay="100">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3571.024!2d70.9123!3d26.9157!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDU0JzU2LjUiTiA3MMKwNTQnNDQuMyJF!5e0!3m2!1sen!2sin!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Inquiry Options -->
+    <section class="quick-inquiry">
+        <div class="container">
+            <div data-aos="fade-up">
+                <h2>Need Quick Assistance?</h2>
+                <p>Choose your preferred way to connect with us</p>
+                
+                <div class="inquiry-buttons">
+                    <a href="https://wa.me/919216595859?text=Hello%20BLC%20Desert%20Safari%2C%20I%20want%20to%20inquire%20about%20your%20services" target="_blank" class="inquiry-btn inquiry-btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Us
+                    </a>
+                    <a href="tel:+919216595859" class="inquiry-btn inquiry-btn-phone">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                    <a href="mailto:blcdesertsafari@gmail.com" class="inquiry-btn inquiry-btn-email">
+                        <i class="fas fa-envelope"></i> Email Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Gallery -->
+    <section class="office-gallery">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Our Office & Team</h2>
+                <p>Take a virtual tour of our workspace and meet our team</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="images/office.jpeg" alt="BLC Desert Safari Office">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-building"></i>
+                        <p>Our Office</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="images/our-fleet.jpeg" alt="Our Fleet">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-car"></i>
+                        <p>Our Fleet</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="images/team.jpeg" alt="Our Team">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-users"></i>
+                        <p>Our Team</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="images/customer-service.jpeg" alt="Customer Service">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-handshake"></i>
+                        <p>Customer Service</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-column">
+                        <h4><i class="fas fa-sun"></i> BLC Desert Safari</h4>
+                        <p style="color: rgba(255,255,255,0.8); line-height: 1.8;">Experience the magic of Jaisalmer desert with authentic cultural programs, thrilling safaris, and unforgettable memories.</p>
+                        <div class="footer-social">
+                            <a href="https://www.facebook.com/share/1GAUynHXZp/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/blcjaisalmertour/" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://wa.me/919216595859" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<a href="https://twitter.com" target="_blank" aria-label="X (Twitter)">
+    <i class="fa-brands fa-x-twitter"></i>
+</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="packages.html">Packages</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-column">
+                        <h4>Our Services</h4>
+                        <ul>
+                            <li><a href="#" onclick="contactWhatsApp('Desert Safari Tours')">Desert Safari Tours</a></li>
+                            <li><a href="#" onclick="contactWhatsApp('Camel Rides')">Camel Rides</a></li>
+                            <li><a href="#" onclick="callNow()">Cab Services</a></li>
+                            <li><a href="#" onclick="contactWhatsApp('Cultural Programs')">Cultural Programs</a></li>
+                            <li><a href="#" onclick="contactWhatsApp('Camping')">Camping</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-column">
+                        <h4>Contact Info</h4>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt" style="color: var(--primary-gold);"></i> 43, Rajputo ka Vasss, Village Damodara Sam Road.</li>
+                            <li><a href="tel:+919216595859"><i class="fas fa-phone" style="color: var(--primary-gold);"></i> +91 9216595859</a></li>
+                            <li><a href="mailto:blcdesertsafari@gmail.com"><i class="fas fa-envelope" style="color: var(--primary-gold);"></i> blcdesertsafari@gmail.com</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 BLC Desert Safari Jaisalmer. All Rights Reserved.</p>
+                <p>Developed by <a href="https://maharishidigitalhub.com" target="_blank" style="color: var(--primary-gold); text-decoration: none; font-weight: bold;">Maharishi Digital Hub</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919216595859?text=Hello%20BLC%20Desert%20Safari%2C%20I%20want%20to%20know%20more%20about%20your%20services" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        // Preloader
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('preloader').style.opacity = '0';
+                setTimeout(function() {
+                    document.getElementById('preloader').style.display = 'none';
+                }, 500);
+            }, 1000);
+        });
+
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // WhatsApp Functions
+        function bookNowWhatsApp() {
+            const message = encodeURIComponent('Hello BLC Desert Safari, I want to book a desert safari package. Please share the details.');
+            window.open(`https://wa.me/919216595859?text=${message}`, '_blank');
+        }
+
+        function contactWhatsApp(service = 'General Inquiry') {
+            const message = encodeURIComponent(`Hello BLC Desert Safari, I'm interested in: ${service}. Please provide more information.`);
+            window.open(`https://wa.me/919216595859?text=${message}`, '_blank');
+        }
+
+        function callNow() {
+            window.location.href = 'tel:+919216595859';
+        }
+
+        // Contact form submission
+        function submitContactForm(event) {
+            event.preventDefault();
+            
+            const form = event.target;
+            const name = form.querySelector('input[placeholder="Enter your name"]').value;
+            const email = form.querySelector('input[type="email"]').value;
+            const phone = form.querySelector('input[type="tel"]').value;
+            const service = form.querySelector('select').value;
+            const date = form.querySelector('input[type="date"]').value;
+            const people = form.querySelector('input[type="number"]').value;
+            const message = form.querySelector('textarea').value;
+
+            const whatsappMessage = encodeURIComponent(`Hello BLC Desert Safari,
+
+I have an inquiry with the following details:
+
+Name: ${name}
+Email: ${email}
+Phone: ${phone}
+Service Interested: ${service}
+Travel Date: ${date || 'Not specified'}
+Number of People: ${people || 'Not specified'}
+Message: ${message || 'No additional message'}
+
+Please get back to me as soon as possible.`);
+
+            // Show loading state
+            const submitBtn = form.querySelector('.btn-submit');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+            submitBtn.disabled = true;
+
+            // Simulate sending
+            setTimeout(() => {
+                window.open(`https://wa.me/919216595859?text=${whatsappMessage}`, '_blank');
+                
+                // Reset form
+                form.reset();
+                
+                // Reset button
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                
+                // Show success message
+                alert('Thank you! Your message has been sent successfully. We will contact you shortly.');
+            }, 1000);
+        }
+
+        // Gallery lightbox effect
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', function() {
+                const imgSrc = this.querySelector('img').src;
+                const lightbox = document.createElement('div');
+                lightbox.style.cssText = `
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background: rgba(0,0,0,0.9);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    z-index: 9999;
+                    cursor: pointer;
+                `;
+                
+                const img = document.createElement('img');
+                img.src = imgSrc;
+                img.style.cssText = `
+                    max-width: 90%;
+                    max-height: 90%;
+                    border-radius: 10px;
+                    box-shadow: 0 10px 50px rgba(0,0,0,0.5);
+                `;
+                
+                lightbox.appendChild(img);
+                document.body.appendChild(lightbox);
+                
+                lightbox.addEventListener('click', function() {
+                    document.body.removeChild(lightbox);
+                });
+            });
+        });
+
+        // Mobile menu auto-close on link click
+        document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+            link.addEventListener('click', function() {
+                const navbarToggler = document.querySelector('.navbar-toggler');
+                const navbarCollapse = document.querySelector('.navbar-collapse');
+                
+                if (window.innerWidth < 992 && navbarCollapse.classList.contains('show')) {
+                    navbarToggler.click();
+                }
+            });
+        });
+
+        // Scroll to top functionality
+        let scrollTopBtn = document.createElement('div');
+        scrollTopBtn.innerHTML = '<i class="fas fa-arrow-up"></i>';
+        scrollTopBtn.style.cssText = `
+            position: fixed;
+            bottom: 100px;
+            right: 35px;
+            width: 50px;
+            height: 50px;
+            background: var(--primary-gold);
+            color: var(--primary-brown);
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 999;
+            box-shadow: 0 5px 20px rgba(244, 180, 26, 0.5);
+            transition: all 0.3s;
+            font-size: 20px;
+        `;
+        document.body.appendChild(scrollTopBtn);
+
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.style.display = 'flex';
+            } else {
+                scrollTopBtn.style.display = 'none';
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        scrollTopBtn.addEventListener('mouseenter', function() {
+            this.style.transform = 'translateY(-5px)';
+            this.style.boxShadow = '0 8px 30px rgba(244, 180, 26, 0.7)';
+        });
+
+        scrollTopBtn.addEventListener('mouseleave', function() {
+            this.style.transform = 'translateY(0)';
+            this.style.boxShadow = '0 5px 20px rgba(244, 180, 26, 0.5)';
+        });
+
+        // Form validation enhancement
+        document.querySelectorAll('input[required], select[required], textarea[required]').forEach(field => {
+            field.addEventListener('invalid', function(e) {
+                e.preventDefault();
+                this.style.borderColor = '#dc3545';
+            });
+            
+            field.addEventListener('input', function() {
+                this.style.borderColor = '';
+            });
+        });
+
+        console.log('BLC Desert Safari - Contact Page Loaded');
+        console.log('Contact: +91 9216595859');
+        console.log('Email: blcdesertsafari@gmail.com');
+    </script>
+</body>
+</html>
